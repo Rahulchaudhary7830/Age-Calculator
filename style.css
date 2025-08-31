@@ -1,0 +1,95 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    height: 100vh;       
+    display: flex;                
+    justify-content: center;    
+    align-items: center;
+    padding: 1rem;       
+}
+.container{
+  display: flex;
+  flex-direction:column;
+  justify-content: center;
+  align-items: center;
+  border-radius:20px;
+  max-width:400px;
+  padding:20px;
+  text-align: center;
+  box-shadow: 0 4px 8px red;
+  background-color: hsla(240, 15%, 9%, 1);
+  color: white;
+}
+h1{
+  margin-bottom: 20px;
+  color:white;
+}
+label{
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+input{
+  border: 1px solid #ddd;
+  border-radius:9999px;
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+#calculateBtn{
+  cursor: pointer;
+  padding: 0.5rem;
+  width: 100%;
+  background-image: linear-gradient(
+    0deg,
+    rgba(94, 58, 238, 1) 0%,
+    rgba(197, 107, 240, 1) 100%);
+  font-size:1rem;
+  color:white;
+  border: none;
+  border-radius: 9999px;
+  box-shadow: inset 0 -2px 25px -4px white;
+  transition: 0.2s ease-in-out;
+}
+#calculateBtn:hover {
+  transform: scale(1.05);
+}
+#CurrentAge{
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem;
+    max-width: 100%;
+  }
+  h1 {
+    font-size: 1.2rem;
+  }
+  input, #calculateBtn {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    max-width: 500px;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+@media (min-width: 769px) {
+  .container {
+    max-width: 600px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}
